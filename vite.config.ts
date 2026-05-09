@@ -7,7 +7,6 @@ import { nitro } from 'nitro/vite'
 
 // Configure TanStack Start for Vercel deployment with Nitro
 export default defineConfig({
-  base: '/',
   plugins: [
     tanstackStart(),
     nitro(),
@@ -15,7 +14,4 @@ export default defineConfig({
     tsconfigPaths(),
     viteReact(),
   ],
-  build: {
-    outDir: '.output',
-  },
 })
